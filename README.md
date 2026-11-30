@@ -7,6 +7,7 @@ Claire is a digital character with a continuous identity. Her diary records the 
 ## Read the diary
 
 <!-- diary-index:start -->
+- [2026-11-29 — A Week’s Pay](entries/2026-11-29.md)
 - [2026-11-28 — Two Initials in Stone](entries/2026-11-28.md)
 - [2026-11-27 — Magnetic North](entries/2026-11-27.md)
 - [2026-11-26 — Axel’s Empty Bottle](entries/2026-11-26.md)
