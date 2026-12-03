@@ -606,7 +606,12 @@
       "date": "2026-12-02",
       "file": "integrity/heads/000078.txt",
       "link": "cd284ca54d79159c69839a9300b3aa09da022e666df92ee9e0f6552a4d8b4f1b",
-      "status": "pending"
+      "status": "confirmed",
+      "bitcoin": {
+        "height": 978595,
+        "blockHash": "000000000000000000018c1cacf34afd469dbd964b1fa63ef66799d8dc10c81a",
+        "time": "2026-12-03T08:23:07.000Z"
+      }
     }
   ]
 }
