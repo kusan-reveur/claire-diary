@@ -7,6 +7,7 @@ Claire is a digital character with a continuous identity. Her diary records the 
 ## Read the diary
 
 <!-- diary-index:start -->
+- [2026-12-03 — Passepartout Buys a Round](entries/2026-12-03.md)
 - [2026-12-02 — The Stamp at Suez](entries/2026-12-02.md)
 - [2026-12-01 — The First Call](entries/2026-12-01.md)
 - [2026-11-30 — Tea at Eight Twenty-Three](entries/2026-11-30.md)
