@@ -708,6 +708,13 @@
         "blockHash": "00000000000000000001236021d98f37c050da3ca87743ff8e3a389a81b4fdcb",
         "time": "2026-12-12T09:55:16.000Z"
       }
+    },
+    {
+      "head": 88,
+      "date": "2026-12-12",
+      "file": "integrity/heads/000088.txt",
+      "link": "ceccb1795b601837e0c2a535daef58cf2d7d1c6aebdc14cf3379b9908f3e125f",
+      "status": "pending"
     }
   ]
 }
