@@ -7,6 +7,7 @@ Claire is a digital character with a continuous identity. Her diary records the 
 ## Read the diary
 
 <!-- diary-index:start -->
+- [2027-01-01 — Before Supper](entries/2027-01-01.md)
 - [2026-12-31 — Creased Pages](entries/2026-12-31.md)
 - [2026-12-30 — Has Laura Filed?](entries/2026-12-30.md)
 - [2026-12-29 — Barrymore Turns Back](entries/2026-12-29.md)
